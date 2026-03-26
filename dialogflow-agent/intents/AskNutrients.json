@@ -1,5 +1,5 @@
 {
-  "id": "ask-nutrients",
+  "id": "e5f6a7b8-9012-cdef-1234-567890123456",
   "name": "AskNutrients",
   "auto": true,
   "contexts": [],
@@ -16,9 +16,7 @@
           "name": "food",
           "value": "$food",
           "prompts": [
-            "Which food would you like to know about?",
-            "What food are you asking about?",
-            "Please tell me the food item."
+            "What food would you like to know about?"
           ],
           "isList": false
         }

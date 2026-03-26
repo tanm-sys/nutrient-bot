@@ -23,7 +23,7 @@
   },
   "defaultTimezone": "America/New_York",
   "webhook": {
-    "url": "YOUR_WEBHOOK_URL_HERE",
+    "url": "https://nutrient-bot.onrender.com/webhook",
     "username": "",
     "headers": {},
     "available": true,
