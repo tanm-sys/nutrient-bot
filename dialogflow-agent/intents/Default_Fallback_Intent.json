@@ -1,0 +1,35 @@
+{
+  "id": "default-fallback-intent",
+  "name": "Default Fallback Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.unknown",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": [
+            "I'm sorry, I didn't understand. Try asking about a food like 'How many calories in an apple?'",
+            "I didn't catch that. Ask me about nutrients in foods, for example: 'What nutrients does a banana have?'",
+            "I'm not sure what you mean. Try asking 'How much protein is in chicken?' or 'Calories in rice?'"
+          ]
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": true,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ask-nutrients",
+  "name": "AskNutrients",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [],
+      "parameters": [
+        {
+          "id": "food",
+          "required": true,
+          "dataType": "@food",
+          "name": "food",
+          "value": "$food",
+          "prompts": [
+            "Which food would you like to know about?",
+            "What food are you asking about?",
+            "Please tell me the food item."
+          ],
+          "isList": false
+        }
+      ],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": []
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": true,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}

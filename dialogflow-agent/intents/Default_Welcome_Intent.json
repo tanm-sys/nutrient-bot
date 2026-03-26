@@ -1,0 +1,39 @@
+{
+  "id": "default-welcome-intent",
+  "name": "Default Welcome Intent",
+  "auto": true,
+  "contexts": [],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "input.welcome",
+      "affectedContexts": [],
+      "parameters": [],
+      "messages": [
+        {
+          "type": 0,
+          "lang": "en",
+          "condition": "",
+          "speech": [
+            "Hello! I'm your nutrient assistant. Ask me about calories, protein, fat, or carbs in any food!",
+            "Hi there! I can help you find nutrient information. Try asking 'How many calories in an apple?'",
+            "Welcome! Ask me about the nutritional content of foods. For example: 'What nutrients does a banana have?'"
+          ]
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [
+    {
+      "name": "WELCOME"
+    }
+  ],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": []
+}
