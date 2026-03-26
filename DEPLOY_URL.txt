@@ -1,0 +1,5 @@
+# Deployment URL
+# Replace with your actual deployed webhook URL after deployment
+# Example: https://nutrient-bot-xxx.onrender.com/webhook
+
+YOUR_WEBHOOK_URL_HERE
