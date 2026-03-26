@@ -1,22 +1,7 @@
 # Deployment URL
-# Replace with your actual deployed webhook URL after deployment
+# Webhook URL for Dialogflow ES fulfillment
 
-# Render Deployment Instructions:
-# 1. Go to https://dashboard.render.com
-# 2. Sign in with GitHub
-# 3. Click "New" → "Web Service"
-# 4. Connect your GitHub repository: tanm-sys/nutrient-bot
-# 5. Configure:
-#    - Name: nutrient-bot
-#    - Runtime: Python 3
-#    - Build Command: pip install -r requirements.txt
-#    - Start Command: gunicorn --bind 0.0.0.0:$PORT app:app
-#    - Plan: Free
-# 6. Click "Create Web Service"
-# 7. Wait for deployment (2-3 minutes)
-# 8. Copy the HTTPS URL and replace below:
+https://nutrient-bot.onrender.com/webhook
 
-YOUR_WEBHOOK_URL_HERE
-
-# Example after deployment:
-# https://nutrient-bot-xxx.onrender.com/webhook
+# Render Dashboard: https://dashboard.render.com/web/srv-d72mt9f5r7bs7389hitg
+# GitHub Repo: https://github.com/tanm-sys/nutrient-bot
