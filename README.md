@@ -1,3 +1,9 @@
+![Nutrient Chatbot · Nutrition lookup with Dialogflow and Flask](./docs/assets/readme-masthead.svg)
+
+A chatbot that looks up nutrient information using the USDA Branded Food Dataset.
+
+---
+
 # Nutrient Chatbot
 
 A fully functional chatbot that answers questions about nutrient content (calories, protein, fat, carbohydrates) using Dialogflow ES and a static lookup from the USDA Branded Food Dataset.
